@@ -1,1 +1,1 @@
-
+This app provide a platform where you can convert your android phone into a bluetooth keyboard. This will only when you install app on both tablet and phone. it work greats for symbols and work prefectly
