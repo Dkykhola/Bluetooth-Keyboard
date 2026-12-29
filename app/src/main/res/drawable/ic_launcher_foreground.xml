@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Keyboard Case Outline / Shadow -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,31 h60 c3.3,0 6,2.7 6,6 v36 c0,3.3 -2.7,6 -6,6 h-60 c-3.3,0 -6,-2.7 -6,-6 v-36 c0,-3.3 2.7,-6 6,-6 z" />
+
+    <!-- Keyboard Plate Inner -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M26,33 h56 c2.2,0 4,1.8 4,4 v32 c0,2.2 -1.8,4 -4,4 h-56 c-2.2,0 -4,-1.8 -4,-4 v-32 c0,-2.2 1.8,-4 4,-4 z" />
+
+    <!-- Row 1 Keycaps -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M30,37 h8 v6 h-8 z M41,37 h8 v6 h-8 z M52,37 h8 v6 h-8 z M63,37 h8 v6 h-8 z M74,37 h8 v6 h-8 z" />
+
+    <!-- Row 2 Keycaps -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M30,46 h8 v6 h-8 z M41,46 h8 v6 h-8 z M52,46 h8 v6 h-8 z M63,46 h8 v6 h-8 z M74,46 h8 v6 h-8 z" />
+
+    <!-- Row 3 Keycaps -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M30,55 h10 v6 h-10 z M43,55 h8 v6 h-8 z M54,55 h8 v6 h-8 z M65,55 h8 v6 h-8 z M76,55 h6 v6 h-6 z" />
+
+    <!-- Spacebar and modifier row -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M30,64 h11 v5 h-11 z M44,64 h24 v5 h-24 z M71,64 h11 v5 h-11 z" />
+
+    <!-- Bluetooth Emblem on Top Badge -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,23 L54,33 L58,29.5 L51.5,24.5 M51.5,31.5 L58,26.5 L54,23" />
+</vector>

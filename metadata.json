@@ -1,0 +1,6 @@
+{
+  "name": "BT Keyboard",
+  "description": "Phone-to-tablet companion keyboard linking over Bluetooth or Wi-Fi to a custom BT Link Keyboard input method for exact, zero-Shift-bug symbol and text typing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
